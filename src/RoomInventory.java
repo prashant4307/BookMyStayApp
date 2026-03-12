@@ -30,4 +30,16 @@ public class RoomInventory {
     public int getAvailability(String type) {
         return rooms.getOrDefault(type, 0);
     }
+
+public void searchAvailableRooms() {
+    System.out.println("Available Rooms:");
+
+    for (String type : rooms.keySet()) {
+        int count = rooms.get(type);
+
+        if (count > 0) {
+            System.out.println(type + " Rooms Available: " + count);
+           }
+        }
+    }
 }
