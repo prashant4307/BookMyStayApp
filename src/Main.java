@@ -2,17 +2,14 @@ public class Main {
 
     public static void main(String[] args) {
 
-        String word = "madam";
-        String reverse = "";
+        RoomInventory inventory = new RoomInventory();
 
-        for(int i = word.length() - 1; i >= 0; i--){
-            reverse = reverse + word.charAt(i);
-        }
+        inventory.displayInventory();
 
-        if(word.equals(reverse)){
-            System.out.println(word + " is a Palindrome");
-        } else {
-            System.out.println(word + " is not a Palindrome");
-        }
+        System.out.println("\nUpdating Double rooms...");
+
+        inventory.updateRoom("Double", 4);
+
+        inventory.displayInventory();
     }
 }
